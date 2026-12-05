@@ -2,17 +2,17 @@
 class Kest < Formula
   desc "Per-project wrapper for helm and terraform"
   homepage "https://github.com/deepak-science/kestrel"
-  url "https://github.com/deepak-science/kestrel/releases/download/v1.4.0/kest-darwin-arm64"
-  version "1.4.0"
-  sha256 "87cfb3bc56ca584f57bb0f9e782a4d36c1e599a18593ec5cf5e91a911c066cab"
+  url "https://github.com/deepak-science/kestrel/releases/download/v1.5.0/kest-darwin-arm64"
+  version "1.5.0"
+  sha256 "1dc72c143f5e9936f96a21453a2d8c34197a1f1cf6ef9c4f8fb05ff68c4ed980"
   license "Apache-2.0"
 
   depends_on arch: :arm64
   depends_on :macos
 
   resource "kestci" do
-    url "https://github.com/deepak-science/kestrel/releases/download/v1.4.0/kestci-darwin-arm64"
-    sha256 "69c9038ad36748106717e7fbee33a1e63bdc4ecb8f4ff3462d55306990575f63"
+    url "https://github.com/deepak-science/kestrel/releases/download/v1.5.0/kestci-darwin-arm64"
+    sha256 "35a3866eda274adca50ecc3711ec69b627b72ee0a75c2ce1230f227c018b3cc9"
   end
 
   def install
